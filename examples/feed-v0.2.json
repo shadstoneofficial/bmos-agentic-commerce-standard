@@ -33,6 +33,7 @@
       "currency": "USD",
       "availability": "in_stock",
       "inventory_quantity": 24,
+      "low_stock": false,
       "gtin": "",
       "mpn": "",
       "brand": "BMOS Demo Brand",
@@ -49,9 +50,7 @@
       "compare_at_price": null,
       "sale_price": "24.99",
       "sale_price_effective_date": "2026-05-21T00:00:00+07:00/2026-05-31T23:59:59+07:00",
-      "marketplace_identifiers": {
-        "amazon_asin": null
-      },
+      "marketplace_identifiers": {},
       "buy_action": {
         "type": "BuyAction",
         "endpoint": "https://secure.checkout.best/buy/prod_001",
