@@ -47,10 +47,17 @@
       "return_policy": "30-day returns accepted for unused items.",
       "msrp": "39.99",
       "compare_at_price": null,
+      "low_stock": false,
       "sale_price": "24.99",
       "sale_price_effective_date": "2026-05-21T00:00:00+07:00/2026-05-31T23:59:59+07:00",
-      "marketplace_identifiers": {
-        "amazon_asin": null
+      "offers": {
+        "@type": "Offer",
+        "price": "29.99",
+        "sale_price": "24.99",
+        "sale_price_effective_date": "2026-05-21T00:00:00+07:00/2026-05-31T23:59:59+07:00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "inventory_quantity": 24
       },
       "buy_action": {
         "type": "BuyAction",

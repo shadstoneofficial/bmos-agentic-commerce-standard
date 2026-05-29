@@ -19,13 +19,13 @@ This repository documents the standard. It does not contain the private BMOS app
 | Version | Status | Document |
 | --- | --- | --- |
 | `v0.1` | Current legacy baseline | [specs/feed/v0.1.md](specs/feed/v0.1.md) |
-| `v0.2` | Draft proposal | [specs/feed/v0.2-draft.md](specs/feed/v0.2-draft.md) |
+| `v0.2` | Accepted | [specs/feed/v0.2-draft.md](specs/feed/v0.2-draft.md) |
 
 ## Proposals
 
 | Proposal | Status | Summary |
 | --- | --- | --- |
-| [0001](proposals/0001-feed-v0.2-product-enrichment.md) | Draft | Product enrichment fields for Feed `v0.2` |
+| [0001](proposals/0001-feed-v0.2-product-enrichment.md) | Accepted | Product enrichment fields for Feed `v0.2` |
 
 ## Examples
 
@@ -77,4 +77,3 @@ Do not expose publicly:
 - Internal channel strategy fields.
 
 Visibility should be enforced by feed inclusion. If a product is public for the feed surface, it appears. If it is private, hidden, disabled, or not enabled for that surface, it does not appear.
-
