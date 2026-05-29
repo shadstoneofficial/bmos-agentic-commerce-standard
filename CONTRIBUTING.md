@@ -2,6 +2,8 @@
 
 This repository is for public standard discussion, not private BMOS app implementation.
 
+For the full lifecycle, see [PROCESS.md](PROCESS.md).
+
 ## Good Standard Requests
 
 A strong proposal includes:
@@ -24,6 +26,15 @@ Use these statuses in proposal documents:
 - `Deferred`: valid, but not in the current version.
 - `Rejected`: not planned.
 
+## Recommended GitHub Flow
+
+1. Open an issue with the feed change proposal form.
+2. Let the discussion settle and answer compatibility or public-data questions.
+3. Create or update a numbered proposal in `proposals/` if the change affects the feed contract.
+4. Update the matching `specs/feed/` document and `examples/` payload.
+5. Link the app implementation pull request or commit after it ships.
+6. Comment on the issue with deployment and verification results.
+
 ## Version Guidelines
 
 Patch-level fixes do not require a new public version when they only correct documented behavior.
@@ -42,4 +53,3 @@ Every proposed public field should answer:
 - Could customers misinterpret it?
 - Does the merchant need a setting to hide it?
 - Is it source catalog data or BMOS storefront overlay data?
-
