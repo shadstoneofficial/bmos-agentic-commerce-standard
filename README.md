@@ -27,6 +27,7 @@ This repository documents the standard. It does not contain the private BMOS app
 | Proposal | Status | Summary |
 | --- | --- | --- |
 | [0001](proposals/0001-feed-v0.2-product-enrichment.md) | Accepted | Product enrichment fields for Feed `v0.2` |
+| [0002](proposals/0002-checkout-actions.md) | Draft | Additive `checkout_actions[]` for merchant-selected checkout destinations |
 
 ## Change Process
 

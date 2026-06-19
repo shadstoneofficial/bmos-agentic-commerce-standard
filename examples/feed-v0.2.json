@@ -7,6 +7,14 @@
   "legacy_feed_urls": {
     "0.1": "https://app.buildmyonlinestore.com/agentic-commerce/feeds/39650790-25aa-4207-8ac0-94252fbbc795?version=0.1"
   },
+  "capabilities": {
+    "checkout_destinations": ["shopify", "secure.checkout.best", "machine.checkout.best"],
+    "human_checkout_available": true,
+    "machine_checkout_available": true,
+    "merchant_platform_checkout_available": true,
+    "primary_human_checkout": "shopify",
+    "primary_agent_checkout": "machine.checkout.best"
+  },
   "products": [
     {
       "id": "prod_001",
@@ -63,7 +71,58 @@
         "type": "BuyAction",
         "endpoint": "https://secure.checkout.best/buy/prod_001",
         "payment_rails": ["card"]
-      }
+      },
+      "checkout_action": {
+        "type": "bmos.agentic_checkout",
+        "endpoint": "https://app.buildmyonlinestore.com/agentic-commerce/checkout",
+        "method": "POST"
+      },
+      "checkout_actions": [
+        {
+          "id": "shopify-product-page",
+          "type": "merchant_product_page",
+          "platform": "shopify",
+          "audience": "human",
+          "label": "View on Shopify",
+          "priority": 10,
+          "method": "GET",
+          "url": "https://saltrimmer.com/products/salt-rimmer-2-tier-green",
+          "requires_redirect": true
+        },
+        {
+          "id": "shopify-cart",
+          "type": "merchant_platform_checkout",
+          "platform": "shopify",
+          "audience": "human",
+          "label": "Checkout on Shopify",
+          "priority": 15,
+          "method": "GET",
+          "url": "https://saltrimmer.com/cart/49123456789012:1",
+          "requires_redirect": true
+        },
+        {
+          "id": "secure-checkout-best",
+          "type": "human_redirect",
+          "platform": "secure.checkout.best",
+          "audience": "human",
+          "label": "Secure checkout",
+          "priority": 20,
+          "method": "POST",
+          "endpoint": "https://app.buildmyonlinestore.com/agentic-commerce/checkout",
+          "response_fields": ["checkout_url", "machine_pay_url", "session_id", "expires_at", "amount", "currency"]
+        },
+        {
+          "id": "machine-checkout-best",
+          "type": "agent_checkout",
+          "platform": "machine.checkout.best",
+          "audience": "agent",
+          "label": "Machine checkout",
+          "priority": 30,
+          "method": "POST",
+          "endpoint": "https://app.buildmyonlinestore.com/agentic-commerce/checkout",
+          "accepted_rails": ["base", "tempo", "solana", "coinbase"]
+        }
+      ]
     }
   ]
 }
